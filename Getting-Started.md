@@ -1,5 +1,5 @@
 # Dataset setup
-To get started, download the MILUV dataset. By default, the devkit expects the data for each experiment is present in **/miluv/data/EXP_NUMBER**, where EXP_NUMBER is the number of the experiment outlined [here](https://github.com/ndahdah/miluv_wiki/wiki/Experiment-Appendix#summary-of-experiments).
+To get started, download the MILUV dataset. By default, the devkit expects the data for each experiment is present in **/miluv/data/EXP_NUMBER**, where EXP_NUMBER is the number of the experiment outlined [here](https://github.com/decargroup/miluv/wiki/Experiment-Appendix#summary-of-experiments).
 
 If you wish to change the default data location, be sure to specify the data directory when creating an instance of the MILUV Dataloader.
 
