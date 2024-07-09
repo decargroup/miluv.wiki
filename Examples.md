@@ -76,7 +76,7 @@ import cv2
 import apriltag
 
 mv = DataLoader(
-    "1c",
+    "3a",
     cir=False,
     barometer=False,
 )
@@ -167,7 +167,7 @@ tag_ids_nlos = [
 ]
 
 mv = DataLoader(
-    "12c",
+    "3l",
     barometer=False,
 )
 
