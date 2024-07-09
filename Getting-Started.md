@@ -17,11 +17,7 @@ inside the devkit's root directory, which installs the package in-place, allowin
 
 For a list of all dependencies, refer to ``requirements.txt`` in the repository's root directory.
 
-To ensure installation was completed without any errors, test the code by running
+To ensure setup and installation was completed without any errors, test the code by running
     
     $ pytest
-in the root directory.
-
-To run the examples found in the examples directory, extra libraries are required. To install these libraries, run
-
-    $ pip3 install -r requirements_dev.txt
+in the root directory. Note that this set of tests will only verify setup and installation when data is placed in the expected default location specified above.
